@@ -16,7 +16,7 @@ export const toc: TocEntry[] = [
   },
   {
     // Japanese American Population Map
-    url: 'https://daigofuji.github.io/japanese-american-population-2024/',
+    url: 'https://pacificcitizen.org/interactives/japanese-american-population/',
     title: 'Japanese American Population Map',
     date: 'May 2026',
     description: 'Census ACS dta in MapBox GL JS for Pacific Citizen/JACL.',
