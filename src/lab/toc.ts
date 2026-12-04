@@ -8,6 +8,13 @@ export interface TocEntry {
 
 export const toc: TocEntry[] = [
   {
+    // useActiveStep scrollytelling hook
+    url: 'https://daigofuji.github.io/use-active-step-example/',
+    title: 'useActiveStep',
+    date: 'December 2026',
+    description: 'A small React hook for scrollytelling that tracks which story card the reader has scrolled to.',
+  },
+  {
     slug: '005-force',
     title: 'Force',
     date: 'October 2026',
