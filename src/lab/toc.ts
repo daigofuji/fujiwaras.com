@@ -8,6 +8,18 @@ export interface TocEntry {
 
 export const toc: TocEntry[] = [
   {
+    slug: '005-force',
+    title: 'Force',
+    date: 'October 2026',
+    description: 'Four range sliders for the d3 forces: manyBody, center, collide, and x/y.',
+  },
+  {
+    slug: '004-blockchain',
+    title: 'Blockchain',
+    date: 'July 2026',
+    description: 'Swaying field of wireframe boxes over a black-to-blue gradient, with orbit controls.',
+  },
+  {
     // Census ACS API URL builder
     url: 'https://bostonglobe.github.io/census-url-builder/',
     title: 'Census ACS API URL Builder',
