@@ -11,6 +11,11 @@ node_modules
 dist
 dist-ssr
 *.local
+*.tsbuildinfo
+
+# AI agent context (personal, kept local)
+CLAUDE.md
+AGENTS.md
 
 # Editor directories and files
 .vscode/*
