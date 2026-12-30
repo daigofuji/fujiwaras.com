@@ -8,6 +8,12 @@ export interface TocEntry {
 
 export const toc: TocEntry[] = [
   {
+    slug: '006-swarm',
+    title: '10 Million Swarm',
+    date: 'December 2026',
+    description: 'A swarm that chases your cursor. Drag the slider from 100 to 10 million particles. How many can your GPU take? Built with TSL and WebGPU.',
+  },
+  {
     // Japaneseballplayers.com
     url: 'https://japaneseballplayers.com/',
     title: 'JapaneseBallPlayers.com',
@@ -25,7 +31,7 @@ export const toc: TocEntry[] = [
     title: 'PacificCitizen.org redesign',
     url: 'https://www.pacificcitizen.org/newspaper-archives/',
     date: 'November 2026',
-    description: 'Using the power of OCR and LLM, created an archive containing 3,363 issues and 93,840 articles, created an "Table of contents" style index page for each issues from 2013 to 1929 (3,079), as well as a child theme based on Twenty Twenty-Five.',
+    description: 'Used OCR and LLMs to build an archive of 3,363 issues and 93,840 articles, with a table of contents page for each of the 3,079 issues from 1929 to 2013. Also a child theme based on Twenty Twenty-Five.',
   },
   {
     slug: '005-force',
@@ -44,14 +50,14 @@ export const toc: TocEntry[] = [
     url: 'https://bostonglobe.github.io/census-url-builder/',
     title: 'Census ACS API URL Builder',
     date: 'June 2026',
-    description: 'A user interface to build Census Bureau\'s American Community Survey API URLs.',
+    description: 'A user interface to build API URLs for the Census Bureau\'s American Community Survey.',
   },
   {
     // Japanese American Population Map
     url: 'https://pacificcitizen.org/interactives/japanese-american-population/',
     title: 'Japanese American Population Map',
     date: 'May 2026',
-    description: 'Census ACS dta in MapBox GL JS for Pacific Citizen/JACL.',
+    description: 'Census ACS data in Mapbox GL JS for Pacific Citizen/JACL.',
   },
   {
     slug: '003-stage',
@@ -67,28 +73,28 @@ export const toc: TocEntry[] = [
     description: 'Eating at every restaurant on the peninsula of Portland, Maine since 2018.',
   },
   {
+    // Maine JS
+    url: 'https://daigofuji.github.io/maine-three-js-sept-2025/1',
+    title: 'Taming Three.js with React Three Fiber',
+    date: 'September 2025',
+    description: 'Presented at Maine JS Lightning Talk, September 9, 2025. Made using slidev.',
+  },
+  {
     url: 'https://daigofuji.github.io/baseball-card-database/',
     title: 'Ichiro baseball cards',
     date: 'April 2025',
     description: 'Baseball cards collection display.',
   },
   {
-    slug: '002-rainbow-swarm',
-    title: 'Rainbow Swarm',
-    date: 'February 2025',
-    description: 'Rainbow-shifting 3D text above an instanced particle swarm that chases the cursor.',
-  },
-  {
     slug: '001-sagarifuji',
     title: 'Sagarifuji',
     date: 'March 2025',
-    description: 'Rotating Sagari-Fuji Kamon with a clickable Fujiwara that cycles through rainbow color.',
+    description: 'Rotating Sagari-Fuji Kamon with a clickable Fujiwara that cycles through rainbow colors.',
   },
   {
-    // Maine JS
-    url: 'https://daigofuji.github.io/maine-three-js-sept-2025/1',
-    title: 'Taming Three.js with React Three Fiber',
-    date: 'September 2025',
-    description: 'Presented at Maine JS Lightning Talk, September 9, 2025. Made using slidev.',
+    slug: '002-rainbow-swarm',
+    title: 'Rainbow Swarm',
+    date: 'February 2025',
+    description: '3D text in a swarm of rainbow particles that swing with the cursor, over a slowly shifting background.',
   },
 ]

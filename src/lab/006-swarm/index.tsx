@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useRef, useState, type RefObject } from 'react'
 import { cos, hash, instanceIndex, positionLocal, sin, time, uniform, vec3 } from 'three/tsl'
 import { Canvas, useFrame } from '@react-three/fiber'
 import { OrbitControls } from '@react-three/drei'
@@ -25,7 +25,7 @@ const positionNode = positionLocal
 function Swarm({ count }: { count: number }) {
   const radius = 0.2 / count ** 0.25 // more dots, smaller dots: 0.06 at 100, 0.02 at 10,000
   const opacity = Math.min(1, 35 / count ** 0.35) // more dots, fainter dots: 1 at 10,000, 0.28 at 1,000,000
-  const sides = count > 10000 ? 6 : 32 // tiny dots don't need to be round
+  const sides = count >= 2000000 ? 3 : count > 10000 ? 6 : 32 // the smaller the dot, the fewer sides it needs
 
   useFrame(({ pointer, viewport }, delta) => {
     const { width, height } = viewport.getCurrentViewport() // visible area at the current zoom
@@ -49,7 +49,27 @@ function Swarm({ count }: { count: number }) {
   )
 }
 
+// Counts frames and writes the rate straight to the page twice a second, so React doesn't re-render.
+function Fps({ output }: { output: RefObject<HTMLSpanElement | null> }) {
+  const timer = useRef({ start: 0, frames: 0 })
+
+  useFrame(() => {
+    const { start, frames } = timer.current
+    const now = performance.now()
+    timer.current.frames = frames + 1
+    if (now - start < 500) return
+    if (start && output.current) {
+      output.current.textContent = ` · ${Math.round(((frames + 1) * 1000) / (now - start))} FPS`
+    }
+    timer.current = { start: now, frames: 0 }
+  })
+
+  return null
+}
+
 export default function Lab006() {
+  const fps = useRef<HTMLSpanElement>(null)
+
   // The slider holds a power of 10 (2 = 100, 7 = 10,000,000), so each step multiplies the count.
   const [power, setPower] = useState(4)
   const count = Number((10 ** power).toPrecision(3))
@@ -59,6 +79,7 @@ export default function Lab006() {
     <>
       <Canvas style={{ background: '#f7f4ec', width: '100vw', height: '100vh', touchAction: 'none' }}>
         <Swarm count={count} />
+        <Fps output={fps} />
         {/* Zoom only: the dots are flat, so they would vanish from the side. */}
         <OrbitControls enableRotate={false} enablePan={false} minDistance={2} maxDistance={10} />
       </Canvas>
@@ -79,7 +100,10 @@ export default function Lab006() {
           accentColor: '#b8893b',
         }}
       >
-        {label}
+        <span>
+          {label}
+          <span ref={fps} aria-hidden="true" />
+        </span>
         <input
           type="range"
           min={2}
