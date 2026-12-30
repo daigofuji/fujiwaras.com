@@ -1,5 +1,5 @@
 import * as THREE from 'three'
-import { Canvas, useFrame } from '@react-three/fiber/webgpu'
+import { Canvas, useFrame } from '@react-three/fiber'
 import { useRef, useState } from 'react'
 import { Center } from '@react-three/drei'
 import { easing } from 'maath'

@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 import { useEffect, useState } from 'react'
-import { Canvas } from '@react-three/fiber/webgpu'
+import { Canvas } from '@react-three/fiber'
 import { GizmoHelper, GizmoViewport, OrbitControls, useGLTF } from '@react-three/drei'
 import '../lab.css'
 

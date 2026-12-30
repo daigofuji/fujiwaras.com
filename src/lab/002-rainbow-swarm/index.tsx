@@ -1,5 +1,5 @@
 import * as THREE from 'three'
-import { Canvas, useFrame, useThree } from '@react-three/fiber/webgpu'
+import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { useRef, useMemo, useEffect } from 'react'
 import { OrbitControls, Text3D, Center } from '@react-three/drei'
 
