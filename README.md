@@ -26,7 +26,7 @@ WebGPU renderer requires Chrome 113+ / Edge. No Safari support yet.
 ## Getting Started
 
 ```bash
-nvm use          # node v22.22.2
+nvm use          # node v26.14.0
 npm install
 npm start
 ```

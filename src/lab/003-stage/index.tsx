@@ -78,7 +78,7 @@ export default function Lab003() {
       <Canvas
         style={{ background: '#0a0a0a', width: '100%', height: '100%' }}
         camera={{ position: [0, 2.2, 6], fov: 45 }}
-        shadows
+        renderer={{ shadows: true }}
       >
         <ambientLight intensity={lights.ambient} />
         <spotLight

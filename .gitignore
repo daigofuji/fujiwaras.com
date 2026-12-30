@@ -27,3 +27,7 @@ AGENTS.md
 *.njsproj
 *.sln
 *.sw?
+
+
+# Blender automatic backups
+*.blend1
