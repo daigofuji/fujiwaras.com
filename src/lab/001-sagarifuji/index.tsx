@@ -36,7 +36,7 @@ function ClickableFujiwara() {
   const [color, setColor] = useState(rainbowColors[0])
 
   const handleClick = () => {
-    const currentIndex = rainbowColors.indexOf(color ?? '')
+    const currentIndex = rainbowColors.indexOf(color)
     setColor(rainbowColors[(currentIndex + 1) % rainbowColors.length])
   }
 
@@ -69,8 +69,8 @@ export default function Lab001() {
   return (
     <Canvas style={{ background: 'radial-gradient(ellipse at center, #f4f4f4, #bbb)', width: '100vw', height: '100vh' }}>
       <ambientLight intensity={1.5} />
-      <directionalLight position={[10, 10, 15]} intensity={2} castShadow />
-      <directionalLight position={[-10, -10, -15]} intensity={0.5} castShadow />
+      <directionalLight position={[10, 10, 15]} intensity={2} />
+      <directionalLight position={[-10, -10, -15]} intensity={0.5} />
       <Center>
         <RotatingSagarifuji />
         <ClickableFujiwara />

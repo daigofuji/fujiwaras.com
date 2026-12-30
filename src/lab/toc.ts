@@ -8,11 +8,24 @@ export interface TocEntry {
 
 export const toc: TocEntry[] = [
   {
+    // Japaneseballplayers.com
+    url: 'https://japaneseballplayers.com/',
+    title: 'JapaneseBallPlayers.com',
+    date: 'December 2026',
+    description: 'Directory of Japanese baseball players in MLB, with stats and photos. Redesign first published in April 2026.',
+  },
+  {
     // useActiveStep scrollytelling hook
     url: 'https://daigofuji.github.io/use-active-step-example/',
     title: 'useActiveStep',
     date: 'December 2026',
     description: 'A small React hook for scrollytelling that tracks which story card the reader has scrolled to.',
+  },
+  {
+    title: 'PacificCitizen.org redesign',
+    url: 'https://www.pacificcitizen.org/newspaper-archives/',
+    date: 'November 2026',
+    description: 'Using the power of OCR and LLM, created an archive containing 3,363 issues and 93,840 articles, created an "Table of contents" style index page for each issues from 2013 to 1929 (3,079), as well as a child theme based on Twenty Twenty-Five.',
   },
   {
     slug: '005-force',
@@ -45,13 +58,6 @@ export const toc: TocEntry[] = [
     title: 'Stage',
     date: 'May 2026',
     description: 'Theatrical stage scene with spotlights.',
-  },
-  {
-    // Japaneseballplayers.com
-    url: 'https://japaneseballplayers.com/',
-    title: 'JapaneseBallPlayers.com',
-    date: 'April 2026',
-    description: 'Directory of Japanese baseball players in MLB, with stats and photos.',
   },
   {
     // Maine Concierge

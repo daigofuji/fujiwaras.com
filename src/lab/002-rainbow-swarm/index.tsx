@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 import { Canvas, useFrame, useThree } from '@react-three/fiber/webgpu'
-import { useRef, useMemo, useEffect, useLayoutEffect } from 'react'
+import { useRef, useMemo, useEffect } from 'react'
 import { OrbitControls, Text3D, Center } from '@react-three/drei'
 
 import '../lab.css'
@@ -35,13 +35,6 @@ function RainbowText({ text, position = [0, 0, 0] }: RainbowTextProps) {
   const textRef = useRef<THREE.Mesh>(null)
   const elapsed = useRef(0)
   const { size } = useThree()
-
-  useLayoutEffect(() => {
-    if (textRef.current) {
-      const box = new THREE.Box3().setFromObject(textRef.current)
-      console.log('Text3D size:', box.getSize(new THREE.Vector3()))
-    }
-  })
 
   useFrame((_, delta) => {
     elapsed.current += delta
@@ -96,8 +89,8 @@ function Swarm({ count, dummy = new THREE.Object3D() }: { count: number; dummy?:
     )
     particles.forEach((particle, i) => {
       const { factor, speed, xFactor, yFactor, zFactor, color } = particle
-      let t = particle.t
-      t = particle.t += speed / 2
+      particle.t += speed / 2
+      const t = particle.t
       const a = Math.cos(t) + Math.sin(t * 1) / 10
       const b = Math.sin(t) + Math.cos(t * 2) / 10
       const s = Math.cos(t)

@@ -36,7 +36,6 @@ export default function Lab005() {
     const simulation = forceSimulation(nodes)
       .force('charge', forceManyBody<Ball>().strength(levers.charge))
       .force('collide', forceCollide<Ball>(levers.collide))
-      .alpha(0.5)
       .on('tick', () => {
         // Write straight to the DOM; React doesn't re-render every frame.
         nodes.forEach((node, i) => {

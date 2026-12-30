@@ -10,15 +10,12 @@ export function Fujiwara({ color, ...props }: FujiwaraProps) {
   return (
     <group {...props} dispose={null}>
       <mesh
-        castShadow
-        receiveShadow
         geometry={curve.geometry}
-        material={curve.material}
         position={[-2.1, 1, 0]}
         rotation={[Math.PI / 2, 0, 0]}
         scale={2.77}
       >
-        <meshStandardMaterial attach="material" color={color} transparent opacity={0.5} />
+        <meshStandardMaterial color={color} transparent opacity={0.5} />
       </mesh>
     </group>
   )
