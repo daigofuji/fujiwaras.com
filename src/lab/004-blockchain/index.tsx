@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 import { useMemo, useRef } from 'react'
-import { Canvas, useFrame } from '@react-three/fiber/webgpu'
+import { Canvas, useFrame } from '@react-three/fiber'
 import { OrbitControls } from '@react-three/drei'
 import '../lab.css'
 

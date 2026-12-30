@@ -13,7 +13,7 @@ Personal creative lab — R3F/WebGPU experiments published as I learn in public.
 | Vite | 8 | Build tooling |
 | React | 19 | UI |
 | TypeScript | 6 | Strict types throughout |
-| @react-three/fiber | 10 alpha (WebGPU) | React renderer for Three.js — import from `/webgpu` |
+| @react-three/fiber | 10 alpha (WebGPU) | React renderer for Three.js — WebGPU by default |
 | @react-three/drei | 11 alpha | Helpers: `Text3D`, `Center`, `OrbitControls`, `useGLTF` |
 | three | 0.184+ | Core 3D engine |
 | wouter | 3 | Lightweight SPA router (~1.5KB, no provider needed) |
